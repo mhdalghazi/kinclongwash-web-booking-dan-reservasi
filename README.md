@@ -9,7 +9,7 @@ Project ini dibuat untuk memenuhi tugas Ujian Akhir Semester mata kuliah **Desai
 | | |
 |---|---|
 | **Video demonstrasi** | https://drive.google.com/file/d/1ghb0YSN2TgjwgC4Xroptf17GEEl-UZo9/view?usp=sharing |
-| **Repository** | [isi link GitHub] |
+| **Repository** (https://github.com/mhdalghazi/kinclongwash-web-booking-dan-reservasi.git) 
 
 ---
 
